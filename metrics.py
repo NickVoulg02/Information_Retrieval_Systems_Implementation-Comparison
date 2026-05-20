@@ -57,7 +57,7 @@ if __name__ == "__main__":
     vector_space = pd.read_csv("vector_space2.csv", index_col=0)
 
     #opening query and relevant answers list
-    f = open("Queries_20", "r")
+    f = open("data/Queries_20", "r")
     file = f.read().splitlines()
     queries =[]
     for line in file:
@@ -65,7 +65,7 @@ if __name__ == "__main__":
     
     f.close()
 
-    f = open("Relevant_20", "r")
+    f = open("data/Relevant_20", "r")
     file = f.read().splitlines()
     relevant_docs = []
     for line in file:
